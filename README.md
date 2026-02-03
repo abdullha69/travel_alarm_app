@@ -37,6 +37,8 @@ main.dart
 
 This project is a starting point for a Flutter application.
 
+- Loom: https://www.loom.com/share/bd4022193871421fb950b0c38d7c6c25
+
 A few resources to get you started if this is your first Flutter project:
 
 - [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
