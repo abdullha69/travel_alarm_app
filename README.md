@@ -33,17 +33,14 @@ main.dart
 2. Get packages:
    ```bash
    flutter pub get
-## Getting Started
+3. Run:
+   ```bash
+   flutter run
 
-This project is a starting point for a Flutter application.
+### commit + push
+```powershell
+git add README.md
+git commit -m "Docs: finalize README"
+git push
 
-- Loom: https://www.loom.com/share/bd4022193871421fb950b0c38d7c6c25
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+  
